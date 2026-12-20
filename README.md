@@ -1,18 +1,10 @@
 # Rabbit Hole
 
-**Use AI to design the assignment. Then close the chat.**
+Rabbit Hole is built around two ideas. When you're new to a subject, you don't know what you don't know. And to really learn it, you have to come up with your own answers, put them into your own words, and give yourself a chance to be wrong.
 
-Rabbit Hole is a skill that turns a topic you're curious about into a self-guided learning exercise in Notion or a plain text file. The AI gets one chance to understand your goals, researches the field, and builds the whole assignment. From there, you work on your own.
+AI can help with the first part. It can also make it easy to skip the second. Even asking for an outline lets someone else decide which questions are worth asking.
 
-## Why get off AI?
-
-There's a moment when you're staring at a blank page and you have to decide what you think. It's tempting to ask AI for a starting point. Even a good outline can quietly make the most interesting decisions for you. It picks the questions, names the alternatives, and tells you what deserves attention.
-
-Rabbit Hole is designed to protect that moment.
-
-At the same time, beginners have a real problem. **How do you ask good questions about a field you barely know exists?** You can spend a weekend reading whatever turns up first and still miss the idea that would change your answer.
-
-That's where we want AI to do serious work. Research the territory, find exceptional people to learn from, and design a problem that makes an overlooked idea matter. Then get out of the way.
+So Rabbit Hole asks what you're curious about, researches the field, and puts together a problem for you to work through in Notion or a plain text file. You write down your questions and take a first guess before you see what it picked out for you to read or watch.
 
 ## What that feels like
 
