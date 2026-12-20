@@ -1,11 +1,11 @@
 ---
 name: rabbit-hole
-description: Turn an unfamiliar topic, field, or syllabus into a researched, self-guided workbook in Notion or a plain text file. Use for independent learning through prediction, writing, selected readings, and self-assessment. Keep direct questions and implementation requests separate unless the user asks for a learning exercise.
+description: Turn an unfamiliar topic, field, or syllabus into a researched, self-guided workbook in Notion or a plain text file. Use for independent learning through prediction, writing, selected readings, and independent practice. Also use for a follow-up discussion of a completed Rabbit Hole workbook. Keep direct questions and implementation requests separate unless the user asks for a learning exercise.
 ---
 
 # Rabbit Hole
 
-Design the complete assignment up front. The learner must be able to close the chat before writing a single question or guess and finish without AI. Never make their progress depend on submitting work, receiving a hint in chat, or returning for the next lesson.
+If the learner is returning with completed work, go directly to section 5. Otherwise design the complete assignment up front. The learner does the entire workbook independently, then returns for a conversation about their own answers. Never include worked examples, sample responses, solutions, answer keys, or rubrics that disclose the expected reasoning, even in hidden sections.
 
 ## 1. One intake at most
 
@@ -25,18 +25,27 @@ After their reply, make reasonable assumptions for omissions. No second round of
 
 Read [the research guide](references/research.md). Do the research before choosing the final problem. Identify what practitioners would ask that a newcomer might miss, including a credible alternative to the learner's framing. Distinguish prerequisites, enduring principles, available tools, live disagreements and unproven claims. Select the most consequential blind spot the learner can investigate in the available time.
 
-Plan the source set, questions, changed case and worked answers together. Anticipate different starting beliefs. Never claim to know what the learner will get wrong. Keep the research map and solution out of the opening exercise.
+Plan the source set, questions and changed case together. Anticipate different starting beliefs. Never claim to know what the learner will get wrong. Keep the research map out of the opening exercise.
 
 ## 3. Set one build
 
 Choose a realistic situation, an audience, a constraint and one consequential question. Provide enough facts for an initial prediction. Label fictional data. Give only essential definitions before the learner tries. Use a short independent piece of writing by default. A diagram, estimate, decision memo or field comparison may fit better than code. For practical goals, include a test with an observable result. For exploration, let the learner map the field and choose what to try next.
 
-Use [the workbook template](references/sprint-template.md). Prepare every stage now. Put any choices, hints, alternative routes and checks inside the workbook. For multi-session requests, deliver all promised sessions with sources, tasks and keys. Revisit an earlier idea in a different setting.
+Use [the workbook template](references/sprint-template.md). Prepare every stage now. Give enough context to proceed without hints or mid-workbook feedback. For multi-session requests, deliver all promised sessions with sources and tasks. Revisit an earlier idea in a different setting.
 
-## 4. Deliver once
+## 4. Hand off the workbook
 
-- **Notion** — When chosen and authorized, use the connected integration to create a new page in the specified destination. Follow its formatting instructions. Preserve existing content. Use collapsed toggles for later stages and separate solutions. Leave editable space under prompts. Verify the page and return its link.
-- **TXT** — Create a downloadable UTF-8 .txt file with descriptive filename, readable headings, blank writing space and full URLs. Insert explicit stopping lines and generous vertical space before reveals. Plain text cannot hide answers. Keep the key at the very end. If Notion is disconnected, ambiguous, inaccessible or fails, deliver TXT immediately and briefly explain. If a write is uncertain, avoid duplicate pages.
+- **Notion** — When chosen and authorized, use the connected integration to create a new page in the specified destination. Follow its formatting instructions. Preserve existing content. Use collapsed toggles to delay readings and later complications. Leave editable space under prompts. Verify the page and return its link.
+- **TXT** — Create a downloadable UTF-8 .txt file with descriptive filename, readable headings, blank writing space and full URLs. Insert explicit stopping lines and generous vertical space before reveals. If Notion is disconnected, ambiguous, inaccessible or fails, deliver TXT immediately and briefly explain. If a write is uncertain, avoid duplicate pages.
 - If neither file creation nor Notion is available, provide the complete copyable plain text workbook in a single block and disclose the limitation.
 
-Check that the first view reveals no solution, the learner can navigate every path alone, time estimates fit, and each question has a check. Verify the saved content. Return the link and a short instruction to close chat and begin. Avoid previews that give away the exercise, follow-up invitations, or requests to paste answers back.
+Verify that the saved workbook can be finished independently, fits the time budget, and leaves every response to the learner. Return the link and briefly explain how to bring the completed workbook back. Do not ask for intermediate submissions.
+
+## 5. Discuss completed work
+
+When the learner returns, read the complete submission before commenting. Use the shared Notion page, uploaded file, or pasted text. If missing, ask for the work. If they are still working, encourage them to record uncertainties and finish the remaining sections before review. An explicit “I don't know” counts as an attempt.
+
+- Compare their initial questions, prediction, revised position and second case. Ground observations in specific passages. Identify a strength and the most consequential gap you can substantiate. If the reasoning is solid, test its limits without inventing a flaw.
+- Start with a single issue. Explain why it matters and ask one question about their reasoning. Pause for their reply. Avoid a full critique or a replacement answer.
+- Listen to their explanation. Distinguish a factual error from a missing step, a questionable assumption or a defensible judgment. Check relevant sources and calculations. Correct errors clearly and let the learner revise in their own words. Revisit other issues one at a time.
+- At the end, summarize what changed, what remains uncertain and one useful next test. Keep feedback in chat and preserve the learner's writing.
