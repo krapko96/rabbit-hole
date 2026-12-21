@@ -25,7 +25,9 @@ After their reply, make reasonable assumptions for omissions. No second round of
 
 Read [the research guide](references/research.md). Do the research before choosing the final problem. Identify what practitioners would ask that a newcomer might miss, including a credible alternative to the learner's framing. Distinguish prerequisites, enduring principles, available tools, live disagreements and unproven claims. Select the most consequential blind spot the learner can investigate in the available time.
 
-Plan the source set, questions and changed case together. Anticipate different starting beliefs. Never claim to know what the learner will get wrong. Keep the research map out of the opening exercise.
+Plan the source set, questions and changed case together. Anticipate different starting beliefs. Never claim to know what the learner will get wrong. Build a reading path around what the learner wants to understand. For a broad subject, put the foundational concepts in learning order before narrowing to the case. Check what each reading assumes. If the first technical source assumes unfamiliar ideas, find and open a short accessible introduction, or use a simpler excerpt. Match the depth to the learner and the time available.
+
+Make the path visible near the top of the workbook, separate from the opening exercise. Name each topic in plain language, pair it with the source or author, and tell the learner where to start reading after their own prediction. Keep findings and hints out of this preview. In the reading section, give the direct link, exact passage, estimated time, purpose and a closed-book question for each topic. Distinguish core readings from optional depth and count the reading time in the budget.
 
 ## 3. Set one build
 
@@ -35,11 +37,11 @@ Use [the workbook template](references/sprint-template.md). Prepare every stage 
 
 ## 4. Hand off the workbook
 
-- **Notion** — When chosen and authorized, use the connected integration to create a new page in the specified destination. Follow its formatting instructions. Preserve existing content. Use collapsed toggles to delay readings and later complications. Leave editable space under prompts. Verify the page and return its link.
+- **Notion** — When chosen and authorized, use the connected integration to create a new page in the specified destination. Follow its formatting instructions. Preserve existing content. Keep the reading path expanded. Label the reading section “Readings and exercises” with its topic and duration. Collapse the actual passages, questions and later complications until the learner is ready. Leave editable space under prompts. Verify the page and return its link.
 - **TXT** — Create a downloadable UTF-8 .txt file with descriptive filename, readable headings, blank writing space and full URLs. Insert explicit stopping lines and generous vertical space before reveals. If Notion is disconnected, ambiguous, inaccessible or fails, deliver TXT immediately and briefly explain. If a write is uncertain, avoid duplicate pages.
 - If neither file creation nor Notion is available, provide the complete copyable plain text workbook in a single block and disclose the limitation.
 
-Verify that the saved workbook can be finished independently, fits the time budget, and leaves every response to the learner. Return the link and briefly explain how to bring the completed workbook back. Do not ask for intermediate submissions.
+Verify that the saved workbook can be finished independently, fits the time budget, and leaves every response to the learner. Check that someone scanning the first screen can find the reading path and that every core topic has a verified source. Return the link, name the starting reading and its location, and briefly explain how to bring the completed workbook back. Do not ask for intermediate submissions.
 
 ## 5. Discuss completed work
 
