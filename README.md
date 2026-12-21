@@ -1,18 +1,16 @@
 # Rabbit Hole
 
-Rabbit Hole was built around two ideas. When you're new to a subject, you don't know what you don't know. And to really learn it, you have to come up with your own answers, put them into your own words, and give yourself a chance to be wrong. Learning in an AI chat window can feel like learning but often amounts to ingestion without recall. 
+Rabbit Hole was built around two ideas. When you're new to a subject, you don't know what you don't know. And to really learn it, you have to come up with your own answers, put them into your own words, and give yourself a chance to be wrong. Learning in an AI chat window can feel like learning but often amounts to ingestion without recall.
 
-How it works:
-- It asks what you're curious about, researches the field, and puts together a problem for you to work through in Notion or a plain text file. You write down your questions and take a first guess before you see what it picked out for you to read or watch.
+## How it works
 
+Start with a topic. If it could go a few ways, Rabbit Hole offers a couple of practice questions. Pick the one you actually want to answer. Rabbit Hole researches it and builds a short workbook in Notion or a text file.
 
-## What we believe about learning
+1. **Answer from what you know.** Write your best attempt and keep it, even if you're unsure.
+2. **Read.** Follow a short list of specific passages selected for that question.
+3. **Answer again.** Close the readings and take another pass at the same problem. A few more pointed questions can help you explain your reasoning.
 
-- **Curiosity needs a concrete problem.** A sample decision or build problem gives you something to anchor your learning.
-- **Generating questions is part of the work.** Write yours before seeing an expert's checklist. The difference between the two can be the most useful thing you discover.
-- **Make a guess you could be wrong about.** Give a reason and say how confident you are. Getting it wrong is useful when you can trace the mistake. A lucky guess deserves scrutiny too.
-- **Good sources age at different speeds.** A decades-old university lecture may be the clearest route into financial accounting. For an agent harness, last week's engineering post or a practitioner's Substack might explain a failure the textbook hasn't caught up with. Look for evidence in both.
-- **Create something in your own words.** Close the source and reconstruct the idea. Write a decision memo, draw a system, explain a trade-off, or predict what an experiment will show. A build can fit on one page.
+Bring both answers back when you're done. Talk through one point at a time and write your own corrections.
 
 ## Installation
 
