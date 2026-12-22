@@ -1,0 +1,38 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "rabbit-hole",
+  "version": "1.0.0",
+  "description": "Turn a topic into a self-guided workbook with selected readings, videos and space to explain what you learn.",
+  "author": {
+    "name": "Kenneth Rapko",
+    "url": "https://github.com/krapko96"
+  },
+  "homepage": "https://github.com/krapko96/rabbit-hole",
+  "repository": "https://github.com/krapko96/rabbit-hole",
+  "keywords": [
+    "learning",
+    "education",
+    "self-study",
+    "research",
+    "workbook"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Rabbit Hole",
+        "shortDescription": "Build a self-study workbook",
+        "longDescription": "Explore an unfamiliar topic through one question. Write a first answer, read or watch selected sources, then close them and explain the idea again in your own words. Web access is needed to check sources. Get a text workbook or use an existing Notion connection. Feedback is optional.",
+        "developerName": "Kenneth Rapko",
+        "category": "Education",
+        "websiteURL": "https://github.com/krapko96/rabbit-hole",
+        "supportURL": "https://github.com/krapko96/rabbit-hole/issues",
+        "logo": "./assets/icon.svg",
+        "composerIcon": "./assets/icon.svg",
+        "defaultPrompt": [
+          "Help me understand earnings reports in 45 minutes.",
+          "Make a workbook about how robots follow spoken instructions."
+        ]
+      }
+    }
+  }
+}

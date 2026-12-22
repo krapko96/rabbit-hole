@@ -1,0 +1,21 @@
+{
+  "name": "rabbit-hole",
+  "version": "1.0.0",
+  "description": "Turn a topic into a self-guided workbook with selected readings, videos and space to explain what you learn.",
+  "author": {
+    "name": "Kenneth Rapko",
+    "url": "https://github.com/krapko96"
+  },
+  "homepage": "https://github.com/krapko96/rabbit-hole",
+  "repository": "https://github.com/krapko96/rabbit-hole",
+  "keywords": [
+    "learning",
+    "education",
+    "self-study",
+    "research",
+    "workbook"
+  ],
+  "icon": "./assets/icon.svg",
+  "documentationUrl": "https://github.com/krapko96/rabbit-hole",
+  "supportUrl": "https://github.com/krapko96/rabbit-hole/issues"
+}
