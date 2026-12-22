@@ -1,5 +1,5 @@
 {
-  "name": "rabbit-hole",
+  "name": "rabbit-hole-workbook",
   "version": "1.0.0",
   "description": "Turn a topic into a self-guided workbook with selected readings, videos and space to explain what you learn.",
   "author": {
@@ -15,7 +15,6 @@
     "research",
     "workbook"
   ],
-  "icon": "./assets/icon.svg",
-  "documentationUrl": "https://github.com/krapko96/rabbit-hole",
-  "supportUrl": "https://github.com/krapko96/rabbit-hole/issues"
+  "license": "MIT",
+  "icon": "./assets/icon.svg"
 }

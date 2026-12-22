@@ -15,5 +15,6 @@
     "research",
     "workbook"
   ],
+  "license": "MIT",
   "logo": "./assets/icon.svg"
 }
