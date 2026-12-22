@@ -1,17 +1,25 @@
 # One question, two answers
 
-Open with the chosen practice question. Build a brief, concrete problem around it. Include only the facts, constraints and definitions needed to attempt it. Label fictional data. Keep the problem unchanged throughout.
+Open with the central question and the estimated total time. Include only the facts and definitions needed to make a first attempt. Label fictional data. Keep source titles, links and later prompts below the first writing space.
 
-## 1. First answer
+Include a brief introduction like this in the learner’s language.
 
-Ask for a first attempt in the learner’s own words using what they know now. A sketch, estimate or explanation can work. Leave editable space. Ask them to keep this answer intact and finish it before reading.
+> You can close the chat now. Keep your first guess so you can see how your thinking changes. By the end, aim to explain how the pieces fit together in words you'd use with a friend.
 
-## 2. Readings
+## 1. What do you think?
 
-Give one ordered list under a visible heading. For each item, name the topic, link directly to the source, identify the passage, estimate the time and say what to look for without giving the answer away. Skip separate writing tasks. Count reading and writing in the total time.
+Invite a first answer from current knowledge. Ask what makes their guess seem plausible and where they're unsure. A sketch or estimate with a short explanation can work. If they're starting from zero, invite them to describe what they imagine happens and where they get stuck.
 
-## 3. Answer again
+Leave editable space. Ask them to keep this answer intact. Add a clear stopping line before the sources so they can finish writing before scrolling.
 
-Repeat the original question verbatim. Ask the learner to close the readings and write a fresh answer. If useful, add one to three short prompts that draw out the reasoning, evidence or trade-offs behind that same answer. No new scenario or separate deliverable.
+## 2. Read and watch
 
-Leave space for the revised answer. End with one line inviting the learner to share both answers for discussion.
+Use a heading that fits the selected media. Give one ordered list. For each item, include the author or publisher, direct link, exact passage or time range, estimated time and one short cue about what to look for. Leave the interpretation to the learner. Skip per-source writing tasks.
+
+## 3. Explain it again
+
+Ask the learner to close the sources and write a fresh explanation without looking back at their first answer. Repeat the original question verbatim and leave writing space.
+
+Then give two or three short, topic-specific questions that bring the foundational ideas together. Ask how one part affects another, what evidence supports a claim or what a single observation leaves uncertain. Avoid vocabulary tests, leading questions and new scenarios. Leave room to answer each prompt. For a very short session, keep just the most useful connection.
+
+Invite the learner to compare their two answers and notice what they can now explain. Make clear they're done. End with one optional line about sharing both answers for feedback.

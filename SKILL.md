@@ -1,44 +1,50 @@
 ---
 name: rabbit-hole
-description: Turn an unfamiliar topic, field, or syllabus into a researched, self-guided workbook in Notion or a plain text file. Use for independent learning through prediction, writing, selected readings, and independent practice. Also use for a follow-up discussion of a completed Rabbit Hole workbook. Keep direct questions and implementation requests separate unless the user asks for a learning exercise.
+description: Turn an unfamiliar topic, field, or syllabus into a researched, self-guided workbook in Notion or a plain text file. Use for independent learning through writing, selected readings, and videos. Also use for a follow-up discussion of a completed Rabbit Hole workbook. Keep direct questions and implementation requests separate unless the user asks for a learning exercise.
 ---
 
 # Rabbit Hole
 
-If the learner is returning with completed work, go directly to section 5. Otherwise design the complete assignment up front. The learner does the entire workbook independently, then returns for a conversation about their own answers. Never include worked examples, sample responses, solutions, answer keys, or rubrics that disclose the expected reasoning, even in hidden sections.
+Plan an investigation the learner can finish with the chat closed. The sources teach the subject. The learner does the explaining. Aim for an accurate account of how the big ideas fit together in the learner's own words. Treat terminology as useful when it improves precision.
 
-## 1. Choose one practice question
+If the learner is returning for feedback, go directly to section 5. Otherwise prepare the whole workbook up front. Never include worked examples, sample responses, solutions, answer keys or rubrics that disclose the expected reasoning, even in hidden sections.
 
-Start from the learner's curiosity and what they already know. If the goal is clear, use it. If several directions are plausible, offer two or three short, concrete practice questions to choose from in a single intake. Recommend one. Ask only for missing context that would change the assignment, such as time, equipment or a Notion destination. Do not ask the learner to diagnose their knowledge gaps.
+## 1. Find the question behind the topic
 
-Use the choice to build one problem. Leave the other options out of the workbook. If preferences are unspecified, use a short session and a UTF-8 text file. No second intake or approval round.
+Use the learner's stated question or purpose when clear. For a broad topic, do a quick survey using [the research guide](references/research.md). Consider several directions privately. Propose one question in everyday language that a beginner can attempt and that connects several foundations of the subject. Favor a broad introduction unless their curiosity points somewhere more specific.
+
+Preview the territory in one sentence without giving away the answer. Invite a redirect by asking what sparked their curiosity. Avoid a menu of interesting questions or asking them to identify gaps in their knowledge. Give a brief introduction like this in the first exchange.
+
+> You'll write a first guess, learn directly from a few sources, then close them and explain it again. You can finish the whole workbook away from chat.
+
+Use at most one short exchange. Ask only for missing details that would change the workbook, such as available time or a Notion destination. If the goal and context are clear, proceed directly. Honor a redirect. Otherwise use the proposed question, a short session and a UTF-8 text file as defaults. No second approval round.
 
 ## 2. Research before writing
 
-Follow [the research guide](references/research.md). Investigate the subject beyond the learner's framing. Open and verify the assigned passages. Choose a small set of readings that will help the learner reconsider their first answer. Keep the wider research map private.
+Follow [the research guide](references/research.md) to map the foundational ideas privately. Select and verify a small set of passages or video segments that help the learner connect those ideas. Give directions to the sources without summarizing their lessons or drawing conclusions for the learner.
 
 ## 3. Write the whole workbook
 
-Follow [the workbook template](references/sprint-template.md). Give just enough context to make the chosen question answerable. Use the same question twice.
+Follow [the workbook template](references/sprint-template.md). Keep the two answers separate.
 
-1. Answer from current knowledge before seeing the readings.
-2. Read a short, visible, ordered selection of specific passages.
-3. Close the sources and answer the original question again, optionally using up to three more precise prompts.
+1. Invite a first explanation and its uncertainties before showing any sources.
+2. Give an ordered selection of material to read or watch.
+3. Repeat the question verbatim for a fresh explanation with sources closed. Follow it with a few prompts that connect the ideas.
 
-Keep the two answers separate. Skip extra cases, per-reading assignments, checklists and reflection sections. Only expand the format when requested. For a requested series, use one question per session. Deliver all sessions up front.
+Skip extra cases, per-source assignments, quizzes and separate reflection sections unless requested. For a series, use one central question per session and deliver all sessions up front.
 
 ## 4. Hand off
 
 - **Notion** — Create a page in the authorized destination, or revise the specified workbook while preserving learner writing. Keep the question and three stages visible. Use editable answer spaces. Collapse only optional material. Check the result and return the page link.
-- **TXT** — Give a downloadable UTF-8 file with a descriptive name, blank writing space, full URLs and a clear break before the readings. Use TXT if Notion is unavailable or the destination is unclear. Explain briefly and avoid duplicate writes. If neither format is available, give the complete text in one copyable block.
+- **TXT** — Create a UTF-8 .txt file with a descriptive name, blank writing space, full URLs and a clear break before the sources. In a local editor such as Cursor, save it in the requested folder or current workspace without overwriting existing work. Return the file path. In chat, provide a download. Use TXT if Notion is unavailable or the destination is unclear. Explain briefly and avoid duplicate writes. If neither format is available, give the complete text in one copyable block.
 
-Check that the learner can attempt the question before seeing any hints, find the readings at a glance, and finish in the available time. Invite them to return with both answers together. Do not request intermediate submissions.
+Check that the learner can attempt the question before seeing any hints, find the sources easily, and finish in the available time. Tell them they can close the chat and finish independently. Offer optional feedback on both answers together. Do not request intermediate submissions.
 
-## 5. Discuss completed work
+## 5. Offer feedback on completed work
 
-When the learner returns, read the complete submission before commenting. Use the shared Notion page, uploaded file, or pasted text. If missing, ask for the work. If they are still working, encourage them to record uncertainties and finish the remaining sections before review. An explicit “I don't know” counts as an attempt.
+When asked for feedback, read the learner's work from the shared Notion page, upload or pasted text. Ask for the work if missing. An explicit “I don't know” counts as an attempt.
 
-- Compare their first and revised answers to the same question. Ground observations in specific passages. Identify a strength and the most consequential gap you can substantiate. If the reasoning is solid, test its limits without inventing a flaw.
-- Start with a single issue. Explain why it matters and ask one question about their reasoning. Pause for their reply. Avoid a full critique or a replacement answer.
-- Listen to their explanation. Distinguish a factual error from a missing step, a questionable assumption or a defensible judgment. Check relevant sources and calculations. Correct errors clearly and let the learner revise in their own words. Revisit other issues one at a time.
-- At the end, summarize what changed, what remains uncertain and one useful next test. Keep feedback in chat and preserve the learner's writing.
+- Compare the two explanations. Look for accurate connections, causes, evidence and limits. Give credit for plain language. Check that a technical term actually carries meaning in the explanation.
+- Point out a specific improvement and the most consequential gap you can support. If the reasoning is sound, say so and stop. Avoid inventing a flaw or adding another exercise.
+- Verify factual corrections against the sources. Distinguish errors from missing reasoning or defensible judgments. Address one issue at a time, pointing to the relevant passage or timestamp. Ask the learner to write their own correction and give them space to do it. Avoid a replacement answer or a lecture.
+- Keep feedback in chat and preserve the learner's writing. No further conversation is required.
