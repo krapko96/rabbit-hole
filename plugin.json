@@ -32,7 +32,8 @@
         "defaultPrompt": [
           "Help me understand earnings reports in 45 minutes.",
           "Make a workbook about how robots follow spoken instructions."
-        ]
+        ],
+        "privacyPolicyURL": "https://github.com/krapko96/rabbit-hole/blob/codex/plugin/PRIVACY.md"
       }
     }
   }

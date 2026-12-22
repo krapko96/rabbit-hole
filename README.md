@@ -15,3 +15,5 @@ Research uses your assistant's web tools. Search providers may receive queries a
 Rabbit Hole consists of instructions and reference files. It runs no independent service, collects no analytics and includes no credentials or bundled connectors. Web access is needed to verify sources. Notion is optional.
 
 [Installation and project details](https://github.com/krapko96/rabbit-hole) · [Report an issue](https://github.com/krapko96/rabbit-hole/issues)
+
+[Privacy](https://github.com/krapko96/rabbit-hole/blob/codex/plugin/PRIVACY.md)
