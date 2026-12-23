@@ -36,8 +36,18 @@ The workbook stands on its own. If you'd like feedback, share both answers. Rabb
 
 Choose the app you already use. You can make your first workbook as a text file without setting up Notion.
 
-- [ChatGPT](#chatgpt) uses a ZIP upload if your workspace allows it.
+- [Claude app](#claude-app) and [ChatGPT](#chatgpt) use a ZIP upload if your account or workspace allows it.
 - [Codex](#codex), [Cursor](#cursor) and [Claude Code](#claude-code) can load the skill from a folder on your computer.
+
+### Claude app
+
+Use Claude on the web or the desktop app for these steps. Claude needs the folder inside the ZIP to be named `rabbit-hole`, so you'll rename it first.
+
+1. [Download Rabbit Hole as a ZIP](https://github.com/krapko96/rabbit-hole/archive/refs/heads/main.zip) and extract it.
+2. Find the extracted `rabbit-hole-main` folder that directly contains `SKILL.md`. Rename that folder to `rabbit-hole`.
+3. Compress the renamed folder itself, not the files inside it. On macOS, right-click it and choose **Compress**. On Windows, right-click it and choose **Send to → Compressed (zipped) folder** or **Compress to ZIP file**.
+4. Open [Plugins](https://claude.ai/plugins) in Claude, select **Add → Upload plugin** and choose your new `rabbit-hole.zip`. If your sidebar shows **Customize** instead, go to **Customize → Skills → + → Create skill → Upload a skill**. If you can't find an upload option, check [availability and settings](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
+5. Start a new chat, type `/` and select `rabbit-hole`. Add the [first workbook prompt](#make-your-first-workbook) and send it.
 
 ### ChatGPT
 
@@ -96,7 +106,11 @@ After selecting the skill, try this prompt.
 
 > I want to understand earnings reports. I have 45 minutes. Make me a plain text workbook.
 
-Rabbit Hole should propose a starting question. Tell it whether that matches your curiosity or what you'd like to change. Once it creates the workbook, open the downloaded `.txt` file or the path it gives you. Write your first answer before scrolling to the sources.
+Rabbit Hole should propose a starting question. Tell it whether that matches your curiosity or what you'd like to change.
+
+You also choose where the workbook goes. Rabbit Hole asks before writing unless you've already said. In a coding app, tell it which folder to use. In a chat app, a text file arrives as a download.
+
+Once it creates the workbook, open the downloaded `.txt` file or the path it gives you. Write your first answer before scrolling to the sources.
 
 ### Use Notion instead
 
@@ -106,7 +120,7 @@ Rabbit Hole should propose a starting question. Tell it whether that matches you
 
    > I want to understand how a robot turns a spoken instruction into movement. I have an hour. Create the workbook under this Notion page [paste link here].
 
-Open the page link Rabbit Hole returns and write directly in the answer spaces. If the assistant can't create the page, Rabbit Hole will offer a text file.
+Open the page link Rabbit Hole returns and write directly in the answer spaces. If the assistant can't create the page, Rabbit Hole will ask where you'd like the workbook instead.
 
 ## Troubleshooting
 

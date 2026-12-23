@@ -17,7 +17,14 @@ Preview the territory in one sentence without giving away the answer. Invite a r
 
 > You'll write a first guess, learn directly from a few sources, then close them and explain it again. You can finish the whole workbook away from chat.
 
-Use at most one short exchange. Ask only for missing details that would change the workbook, such as available time or a Notion destination. If the goal and context are clear, proceed directly. Honor a redirect. Otherwise use the proposed question, a short session and a UTF-8 text file as defaults. No second approval round.
+Have the learner choose where the workbook goes before you write it. Ask in the same message as the proposed question. If the question is already clear, ask about the destination alone. Offer only the places you can write to.
+
+- **Notion** — Ask which page to create it under, or accept a link.
+- **Text file** — In a local editor, ask which folder to save it in and mention the current workspace as one option. In a chat app, say it will be a download.
+
+A destination already named in the request counts as the choice, so don't ask again. If only part of it is missing, such as the folder or the Notion page, ask for that part. Never pick a destination on the learner's behalf. If they reply without choosing, ask once more for the destination only and wait.
+
+Keep the setup to one short exchange apart from that reminder. Ask only for other missing details that would change the workbook, such as available time. Honor a redirect. Otherwise use the proposed question and a short session as defaults. No second approval round.
 
 ## 2. Research before writing
 
@@ -35,8 +42,12 @@ Skip extra cases, per-source assignments, quizzes and separate reflection sectio
 
 ## 4. Hand off
 
-- **Notion** — Create a page in the authorized destination, or revise the specified workbook while preserving learner writing. Keep the question and three stages visible. Use editable answer spaces. Collapse only optional material. Check the result and return the page link.
-- **TXT** — Create a UTF-8 .txt file with a descriptive name, blank writing space, full URLs and a clear break before the sources. In a local editor such as Cursor, save it in the requested folder or current workspace without overwriting existing work. Return the file path. In chat, provide a download. Use TXT if Notion is unavailable or the destination is unclear. Explain briefly and avoid duplicate writes. If neither format is available, give the complete text in one copyable block.
+Write to the destination the learner chose.
+
+- **Notion** — Create a page there, or revise the specified workbook while preserving learner writing. Keep the question and three stages visible. Use editable answer spaces. Collapse only optional material. Check the result and return the page link.
+- **TXT** — Create a UTF-8 .txt file with a descriptive name, blank writing space, full URLs and a clear break before the sources. In a local editor such as Cursor, save it in the chosen folder without overwriting existing work. Return the file path. In chat, provide a download.
+
+If the chosen destination fails, explain briefly and ask where to write instead. Don't switch on your own, and avoid duplicate writes. If neither format is available, give the complete text in one copyable block.
 
 Check that the learner can attempt the question before seeing any hints, find the sources easily, and finish in the available time. Tell them they can close the chat and finish independently. Offer optional feedback on both answers together. Do not request intermediate submissions.
 
